@@ -1,0 +1,188 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin-top: -20px;
+    padding: 0;
+}
+
+#boxes {
+    display: flex;
+    margin: 40px 0px 0px 20px;
+}
+
+#profilebox {
+    margin-left: 1px;
+    width: 300px;
+    height: 590px;
+    border: 0.05px solid black;
+    border-radius: 4%;
+    background-color: #A1BE95;
+    position: relative;
+    box-shadow:rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+#detailbox {
+    margin-left: 20px;
+    width: 980px;
+    height: 590px;
+    border: 0.05px solid black;
+    border-radius: 12px;
+    background-color: #A1BE95;
+    box-shadow:rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    
+}
+
+#profilephoto {
+    position: absolute;
+    width: 200px;
+    height: 190px;
+    border-radius: 50%;
+    background-color: white;
+    margin: 35px 0 0 50px;
+}
+
+#info {
+    position: absolute;
+    width: 85%;
+    height: 60px;
+    background-color: white;
+    margin: 270px 0 0 25px;
+    border-radius: 12px;
+}
+
+span {
+    text-transform: uppercase;
+}
+
+.search-container {
+    position: relative;
+    width: 60%;
+    margin: 0 auto 20px;
+}
+
+.search-bar {
+    width: 100%;
+    padding: 10px 40px 10px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar:focus {
+    outline: none;
+    border-color: #4caf50;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+}
+
+.search-icon {
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #4caf50;
+    cursor: pointer;
+}
+
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-size: 16px;
+    color: #333;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    table-layout: fixed;
+}
+
+.table-wrapper {
+    height: calc(590px - 150px);
+    overflow-y: auto;
+}
+
+table thead {
+    position: sticky;
+    top: -5px;
+    background-color: #4caf50;
+    color: white;
+    text-align: left;
+    padding: 12px;
+    font-weight: bold;
+    border: 1px solid #ddd;
+    z-index: 1;
+   
+}
+
+table thead tr {
+    height: 40px;
+}
+
+table tbody {
+    width: 100%;
+    display: table-row-group;
+    font-family: "Trirong", serif;
+}
+
+table tbody.placeholder::before {
+    content: "No books available.";
+    display: block;
+    text-align: center;
+    font-size: 16px;
+    color: #999;
+    padding: 20px 0;
+}
+
+table tbody tr:hover {
+    background-color: green;
+    transition: background-color 0.1s ease;
+}
+
+.container h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.request-button {
+      padding: 8px 16px;
+      margin-left: 8px;
+      background-color: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+  }
+  
+  .request-button:hover {
+      background-color: #0056b3;
+  }
+  
+          #booksTable th:nth-child(1) {
+    		width: 60px; /* Adjust the width as needed */
+  		}
+  		#booksTable th:nth-child(3) {
+    		width: 150px; /* Adjust the width as needed */
+  		}
+  		#booksTable th:nth-child(4) {
+    		width: 130px;
+  
+  		}
+  		#booksTable td:nth-child(1) {
+    		text-align: center;
+  		}
+
+  		#booksTable {
+    		table-layout: fixed;
+    		
+  		}
+
+
+
